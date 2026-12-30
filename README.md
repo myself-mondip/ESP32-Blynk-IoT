@@ -172,8 +172,6 @@ This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) f
 
 ---
 
-\<p align="center">
-&#x20; \<strong>ESP32-Blynk-IoT\</strong>
-&#x20; \<br/>
-&#x20; Built with ESP32, sensors and IoT technology.
-\</p>
+### ESP32-Blynk-IoT
+
+Built with ESP32, Blynk, DHT22 and IoT technology.
