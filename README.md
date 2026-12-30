@@ -161,7 +161,6 @@ ESP32-Blynk-IoT/
 │   └── sketch.ino
 │
 ├── images/
-│   ├── circuit.png
 │   ├── blynk-dashboard.png
 │   └── wokwi-simulation.png
 │
