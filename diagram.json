@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "author": "Mondip Gogoi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-breadboard-half",
+      "id": "bb1",
+      "top": -109,
+      "left": -159,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": 75.14,
+      "left": -44.3,
+      "rotate": 90,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -32.4,
+      "left": -111.4,
+      "attrs": { "color": "limegreen" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 43.2,
+      "left": -125.35,
+      "rotate": 270,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht1",
+      "top": -105.3,
+      "left": 4.2,
+      "attrs": { "temperature": "80", "humidity": "100" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "bb1:tn.25", "esp:GND.2", "black", [ "v0.1", "h-30.4", "v163.2", "h249.6" ] ],
+    [ "bb1:11t.b", "bb1:tn.9", "black", [ "v38.3" ] ],
+    [ "bb1:14t.b", "bb1:tp.11", "red", [ "v0" ] ],
+    [ "bb1:tp.1", "esp:3V3", "red", [ "v-0.3", "h75.2", "v153.6" ] ],
+    [ "bb1:13t.b", "esp:4", "green", [ "h-57.6", "v192" ] ],
+    [ "dht1:VCC", "bb1:14t.e", "", [ "$bb" ] ],
+    [ "dht1:SDA", "bb1:13t.e", "", [ "$bb" ] ],
+    [ "dht1:NC", "bb1:12t.e", "", [ "$bb" ] ],
+    [ "dht1:GND", "bb1:11t.e", "", [ "$bb" ] ],
+    [ "led1:A", "bb1:25t.e", "", [ "$bb" ] ],
+    [ "led1:C", "bb1:26t.e", "", [ "$bb" ] ],
+    [ "r1:1", "bb1:tn.21", "", [ "$bb" ] ],
+    [ "r1:2", "bb1:26t.d", "", [ "$bb" ] ],
+    [ "bb1:25t.d", "esp:2", "green", [ "v86.4", "h-38.4", "v153.6", "h76.8", "v0", "h28.8" ] ]
+  ],
+  "dependencies": {}
+}
