@@ -1,17 +1,14 @@
+
 # ESP32-Blynk-IoT
 
-\<p align="center">
-&#x20; \<strong>Wireless LED Control & Environmental Monitoring\</strong>
-&#x20; \<br/>
-&#x20; An IoT project built with ESP32, Blynk and DHT22.
-\</p>
+### Wireless LED Control & Environmental Monitoring
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Platform-ESP32-blue?style=for-the-badge&logo=espressif](https://img.shields.io/badge/Platform-ESP32-blue?style=for-the-badge\&logo=espressif)" alt="ESP32"/>
-&#x20; \<img src="[https://img.shields.io/badge/IoT-Blynk-23C48E?style=for-the-badge](https://img.shields.io/badge/IoT-Blynk-23C48E?style=for-the-badge)" alt="Blynk"/>
-&#x20; \<img src="[https://img.shields.io/badge/Language-C%2FC%2B%2B-00599C?style=for-the-badge&logo=cplusplus](https://img.shields.io/badge/Language-C%2FC%2B%2B-00599C?style=for-the-badge\&logo=cplusplus)" alt="C++"/>
-&#x20; \<img src="[https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)" alt="MIT License"/>
-\</p>
+An IoT project built with ESP32, Blynk and DHT22.
+
+![ESP32](https://img.shields.io/badge/Platform-ESP32-blue?style=for-the-badge&logo=espressif)
+![Blynk](https://img.shields.io/badge/IoT-Blynk-23C48E?style=for-the-badge)
+![C++](https://img.shields.io/badge/Language-C%2FC%2B%2B-00599C?style=for-the-badge&logo=cplusplus)
+![MIT License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
 
 ---
 
